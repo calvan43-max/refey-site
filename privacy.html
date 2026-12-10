@@ -23,7 +23,7 @@
 
   <main class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 3, 2026</p>
+    <p class="updated">Last updated: December 10, 2026</p>
 
     <p>Refey Inc. ("Refey", "we") runs the Refey app, which connects organizers of basketball games and tournaments in Ontario with officials. This policy explains what personal information we collect, why, who we share it with, and the choices you have. We follow Canada's <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA).</p>
 
@@ -54,6 +54,12 @@
       <li><strong>Your officials:</strong> favorites, direct offers, ratings you give, and problem reports you send (including what you write).</li>
       <li><strong>Payments:</strong> what you paid, booking fees, refunds and their status, and Stripe's references for them. Your card is entered into and kept by <strong>Stripe</strong>; we never see or store your card number.</li>
     </ul>
+    <h3>Trainers and trainees</h3>
+    <ul>
+      <li><strong>Trainer profile:</strong> your bio, hourly rate, sports, online and/or in person, city and travel distance, weekly available times, whether you're taking bookings, an optional phone number, and Refey's approval decision and any note.</li>
+      <li><strong>Training sessions:</strong> who booked whom, the date, time, length and sport, online or in person, the meeting place, the trainee's note and optional phone number, the trainer's reason if they decline, and the session's status, payments, card holds, refunds, the trainer's pay, and problem reports (including what you write).</li>
+      <li><strong>Trainer ratings:</strong> the stars and tags trainees give.</li>
+    </ul>
     <h3>Activity</h3>
     <ul>
       <li>Claims, releases, swaps, drop-outs, cancellations and payouts, with their times, so the app works and we can resolve problems.</li>
@@ -68,7 +74,13 @@
       <tr><td>Organizers and officials searching</td><td>Your @username, home city, sports and years of experience — only if you allow being found.</td></tr>
       <tr><td>Officials you swap with</td><td>Your @username and experience.</td></tr>
     </table>
-    <p>Officials see the host name, venue and game details of the games they can claim; the venue address is shown once they claim. Nobody else sees your email, date of birth, licence photo, tax info, strikes or payment details. Officials see their own rating average and tags, never who rated them.</p>
+    <table>
+      <tr><th>Who</th><th>What they see (training sessions)</th></tr>
+      <tr><td>Anyone signed in (Find a trainer)</td><td>A trainer's first name and last initial, @username, bio, city, sports and years, rate, weekly times, number of sessions done and number of ratings, and their rating average and tag counts once they have 3 ratings. Never their phone or email.</td></tr>
+      <tr><td>A trainer you send a request to</td><td>Your first name and last initial, @username, the time, and your note and meeting place.</td></tr>
+      <tr><td>Both people on a booked session</td><td>Each other's name, @username and email, and phone number if given — from when the session is booked until 7 days after it.</td></tr>
+    </table>
+    <p>Officials see the host name, venue and game details of the games they can claim; the venue address is shown once they claim. Apart from a booked training session (above), nobody else sees your email, date of birth, licence photo, tax info, strikes or payment details. Officials see their own rating average and tags, never who rated them. Nobody sees who gave a trainer rating.</p>
 
     <h2>Why we use it</h2>
     <ul>
@@ -86,9 +98,9 @@
     <table>
       <tr><th>Provider</th><th>What for</th></tr>
       <tr><td>Supabase</td><td>Our database, sign-in and private file storage (including licence photos).</td></tr>
-      <tr><td>Stripe</td><td>Taking card payments and refunds from organizers, and paying officials (Stripe Connect). Stripe collects what it needs to verify officials and pay them.</td></tr>
+      <tr><td>Stripe</td><td>Taking card payments and refunds from organizers, holding and charging trainees' cards for sessions, and paying officials and trainers (Stripe Connect). Stripe collects what it needs to verify officials and pay them.</td></tr>
       <tr><td>Expo</td><td>Delivering push notifications to your phone (through Apple and Google).</td></tr>
-      <tr><td>Resend</td><td>Sending our emails, such as sign-in codes, from no-reply@refey.ca.</td></tr>
+      <tr><td>Resend</td><td>Sending our emails, such as sign-in codes and session emails (new request, accepted, declined, expired — they show @usernames only), from no-reply@refey.ca.</td></tr>
       <tr><td>ImprovMX</td><td>Forwarding email sent to support@refey.ca to our team.</td></tr>
       <tr><td>Apple and Google</td><td>App downloads and push notification delivery.</td></tr>
     </table>
@@ -103,6 +115,7 @@
       <li>Your driver's licence photo: until 30 days after we review your details, or until you delete your account, whichever comes first.</li>
       <li>Payment, payout, refund and tax records, including officials' tax info (name, address and SIN): as long as the law requires (at least six years after the last year they relate to), even after you delete your account.</li>
       <li>Records we need for safety and fairness (for example strikes and the log of our team's decisions): as long as reasonably needed.</li>
+      <li>If you delete your account: your trainer profile is deleted, and the ratings about you as a trainer are deleted. As a trainee, your phone number, notes and meeting places are removed from your sessions. The sessions themselves stay as payment records, and ratings you gave stay, without your name.</li>
     </ul>
 
     <h2>How we protect it</h2>
@@ -111,7 +124,7 @@
     <h2>Your choices and rights</h2>
     <ul>
       <li><strong>See or correct</strong> your information: much of it is in the app (Profile, your official details and Tax info). For anything else, email us.</li>
-      <li><strong>Notifications:</strong> turn each kind on or off in Profile → Notifications, or turn them off on your phone.</li>
+      <li><strong>Notifications:</strong> turn each kind on or off in Profile → Notifications (including Training sessions), or turn them off on your phone.</li>
       <li><strong>Being found:</strong> officials can turn off being found by @username in Profile.</li>
       <li><strong>Delete your account:</strong> see <a href="delete-account.html">Delete your account</a>.</li>
       <li><strong>Withdraw consent:</strong> you can stop using Refey and ask us to delete your account at any time. Some features need certain information to work.</li>
