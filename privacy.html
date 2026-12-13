@@ -23,7 +23,7 @@
 
   <main class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 10, 2026</p>
+    <p class="updated">Last updated: December 13, 2026</p>
 
     <p>Refey Inc. ("Refey", "we") runs the Refey app, which connects organizers of basketball games and tournaments in Ontario with officials. This policy explains what personal information we collect, why, who we share it with, and the choices you have. We follow Canada's <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA).</p>
 
@@ -42,6 +42,7 @@
     <ul>
       <li><strong>Official details:</strong> your home city, how far you'll travel, each sport you officiate with the <strong>year you started</strong> (and the years of experience worked out from it), and whether other users can find you by @username.</li>
       <li><strong>Driver's licence photo:</strong> used only to check your identity when we review your details. It's kept in private storage that only you and our review team can open. <strong>We delete it 30 days after we review your details, or when you delete your account.</strong></li>
+      <li><strong>Profile picture:</strong> a picture you choose (it can be you, a logo or a cartoon). Officials need an approved picture to take games and training sessions. Our team reviews each picture before it's shown, and keeps a record of reports about it (who reported it and why). The app makes it smaller and square on your phone before uploading.</li>
       <li><strong>Review:</strong> whether your details are approved or rejected, and any note we give you.</li>
       <li><strong>Standing:</strong> strikes (for late drop-outs and confirmed no-shows), suspensions, and the history of those changes.</li>
       <li><strong>Ratings:</strong> the stars and tags organizers give you after a game.</li>
@@ -71,7 +72,7 @@
     <h2>What other users see</h2>
     <table>
       <tr><th>Who</th><th>What they see about an official</th></tr>
-      <tr><td>Organizers of games you work</td><td>Your first name and last initial (for example "John S."), @username, and your experience badge for the sport. Your rating average once you have 3 ratings.</td></tr>
+      <tr><td>Organizers of games you work</td><td>Your first name and last initial (for example "John S."), @username, your profile picture, and your experience badge for the sport. Your rating average once you have 3 ratings. They keep seeing your picture once you've claimed one of their games, even if you later drop out or the game is cancelled.</td></tr>
       <tr><td>Organizers and officials searching</td><td>Your @username, home city, sports and years of experience — only if you allow being found.</td></tr>
       <tr><td>Officials you swap with</td><td>Your @username and experience.</td></tr>
       <tr><td>Everyone who sees your experience badge (above)</td><td>"Trained on Refey" beside your experience badge in each sport where you've completed at least 2 hours of training sessions on Refey.</td></tr>
@@ -81,8 +82,9 @@
       <tr><td>Anyone signed in (Find a trainer)</td><td>A trainer's first name and last initial, @username, bio, city, sports and years, rate, weekly times, number of sessions done and number of ratings, and their rating average and tag counts once they have 3 ratings. Never their phone or email.</td></tr>
       <tr><td>A trainer you send a request to</td><td>Your first name and last initial, @username, the time, and your note and meeting place.</td></tr>
       <tr><td>Both people on a booked session</td><td>Each other's name, @username and email, and phone number if given — from when the session is booked until 7 days after it. Both also see if the trainer marked that the trainee didn't show.</td></tr>
+      <tr><td>A trainee whose session the trainer accepted</td><td>The trainer's profile picture. Before that, Find a trainer shows only their initials.</td></tr>
     </table>
-    <p>Officials see the host name, venue and game details of the games they can claim; the venue address is shown once they claim. Apart from a booked training session (above), nobody else sees your email, date of birth, licence photo, tax info, strikes or payment details. Officials see their own rating average and tags, never who rated them. Nobody sees who gave a trainer rating.</p>
+    <p>Officials see the host name, venue and game details of the games they can claim; the venue address is shown once they claim. Apart from a booked training session (above), nobody else sees your email, date of birth, licence photo, tax info, strikes or payment details. Nobody else sees your profile picture either: other officials, and organizers whose games you haven't claimed, see only your initials. Anyone who can see your picture can report it to us; we don't tell you who reported it. Officials see their own rating average and tags, never who rated them. Nobody sees who gave a trainer rating.</p>
 
     <h2>Why we use it</h2>
     <ul>
@@ -99,7 +101,7 @@
     <p>We use these service providers to run Refey. They may only use your information to provide their service to us.</p>
     <table>
       <tr><th>Provider</th><th>What for</th></tr>
-      <tr><td>Supabase</td><td>Our database, sign-in and private file storage (including licence photos).</td></tr>
+      <tr><td>Supabase</td><td>Our database, sign-in and private file storage (including licence photos and profile pictures).</td></tr>
       <tr><td>Stripe</td><td>Taking card payments and refunds from organizers, holding and charging trainees' cards for sessions, and paying officials and trainers (Stripe Connect). Stripe collects what it needs to verify officials and pay them.</td></tr>
       <tr><td>Expo</td><td>Delivering push notifications to your phone (through Apple and Google).</td></tr>
       <tr><td>Resend</td><td>Sending our emails, such as sign-in codes and session emails (new request, accepted, declined, expired — they show @usernames only), from no-reply@refey.ca.</td></tr>
@@ -115,13 +117,14 @@
     <ul>
       <li>Your account information, while your account is open.</li>
       <li>Your driver's licence photo: until 30 days after we review your details, or until you delete your account, whichever comes first.</li>
+      <li>Your profile picture: while your account is open. A picture you replace, or one we don't approve, is deleted within about a day after it's replaced or reviewed. Your pictures are deleted when you delete your account.</li>
       <li>Payment, payout, refund and tax records, including officials' tax info (name, address and SIN): as long as the law requires (at least six years after the last year they relate to), even after you delete your account.</li>
       <li>Records we need for safety and fairness (for example strikes and the log of our team's decisions): as long as reasonably needed.</li>
       <li>If you delete your account: your trainer profile is deleted, and the ratings about you as a trainer are deleted. As a trainee, your phone number, notes and meeting places are removed from your sessions. The sessions themselves stay as payment records, and ratings you gave stay, without your name.</li>
     </ul>
 
     <h2>How we protect it</h2>
-    <p>Access to personal information is limited by role: each user can read only their own private information, and the app's database rules enforce what others can see. Licence photos are in private storage. Your SIN is encrypted as soon as you save it, with a key kept separately from our database; after that the app only ever shows its last 3 digits. Only our team can see the full SIN, only to prepare the tax reports, and each time they do it's logged. Data is encrypted in transit. Only our team can review officials, and their actions are logged.</p>
+    <p>Access to personal information is limited by role: each user can read only their own private information, and the app's database rules enforce what others can see. Licence photos and profile pictures are in private storage; the app gets a profile picture through a link that expires after 15 minutes, and only for someone allowed to see it. Your SIN is encrypted as soon as you save it, with a key kept separately from our database; after that the app only ever shows its last 3 digits. Only our team can see the full SIN, only to prepare the tax reports, and each time they do it's logged. Data is encrypted in transit. Only our team can review officials, and their actions are logged.</p>
 
     <h2>Your choices and rights</h2>
     <ul>
